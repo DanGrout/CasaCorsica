@@ -89,7 +89,7 @@
       {
         "id": "shelley-putt-putt",
         "name": "Shelley Point Putt-Putt",
-        "description": "Enjoy a round of Putt Putt at the Shelley Point Putt-Putt course. Perfect for families and golf enthusiasts alike.",
+        "description": "Enjoy a round of Putt Putt at the Shelley Point Putt-Putt course. Perfect for families and golf enthusiasts alike. Clubs can be rented at the clubhouse.",
         "image": "/images/putt-putt.webp",
         "time": "10 min walk or 5 min drive",
         "categories": ["outdoors", "family"],
@@ -464,7 +464,7 @@
     {
       "id": "climate",
       "title": "Heating & air-conditioning",
-      "body": "The main bedroom has an aircon unit — remote is on or in the bedside table. Set to 22°C for comfort and please switch off when you go out or open the doors. Fan and heater can be found in the down stairs bedroom cupboard."
+      "body": "The main bedroom has an aircon unit — remote is on or in the bedside table. Set to 22°C for comfort and please switch off when you go out or open the doors. Fan and heater can be found in the down stairs bedroom cupboard. There is a small tower fan upstairs."
     },
     {
       "id": "tv",
@@ -474,7 +474,7 @@
     {
       "id": "loadshedding",
       "title": "Power outages (load-shedding)",
-      "body": "We have a small battery backup that keeps the Wi-Fi running during outages as well as an emergency light in the bottom kitchen drawer."
+      "body": "If power is to trip or cut off, please notify the host as soon as possible. We have a small battery backup that keeps the Wi-Fi running during outages as well as an emergency light in the bottom kitchen drawer."
     },
     {
       "id": "water",
@@ -484,7 +484,7 @@
     {
       "id": "braai",
       "title": "Braai (barbecue)",
-      "body": "The built in braai is yours to enjoy. Tongs and a grill brush are in the cupboard to the right of the braai. Please make sure coals are completely out before you go to bed, and never leave a hot braai unattended. Please do not dispose of hot ash in the bin. Additional Braai wood can be purchased from the local supermarket."
+      "body": "The built in braai is yours to enjoy. Tongs and a grill brush are in the cupboard to the top right of the braai. Please make sure coals are completely out before you go to bed, and never leave a hot braai unattended. Please do not dispose of hot ash in the bin."
     },
     {
       "id": "quiet-hours",
@@ -495,6 +495,21 @@
       "id": "lights",
       "title": "Automatic lights on feature wall",
       "body": "The lights on the feature wall turn on automatically at 6p.m. and off at 11pm. Should you wish to switch them off, there is a switch on the plugpoint behind the picture frame."
+    },
+    {
+      "id": "bar-fridge",
+      "title": "Bar & Fridge",
+      "body": "The bar and fridge are available for your use. If the bar fridge is off, please do contact us and we will switch it on for you as it is remotely controlled."
+    },
+    {
+      "id": "beach-towels",
+      "title": "Beach Towels",
+      "body": "Unfortunately, beach towels are not available at Casa Corsica. Please remember to provide your own."
+    },
+    {
+      "id": "locked-cupboards",
+      "title": "Locked Cupboards",
+      "body": "The locked cupboards contain personal belongings. Please respect our privacy and do not open them. If you need anything, please contact us and we will assist you."
     },
     {
       "id": "late-checkout",
@@ -604,7 +619,7 @@
         "title": "Crown of Callosities",
         "medium": "Vector Illustration Print on Card",
         "size": "A1 900mm w x 600mm h",
-        "location": "Not currently on display",
+        "location": "Above the TV",
         "image": "/images/art-crown.webp",
         "available": true
       }
