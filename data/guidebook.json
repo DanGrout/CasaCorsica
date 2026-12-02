@@ -96,6 +96,35 @@
         "additionalLinks": [{"title": "Putt-Putt Course", "url": "https://maps.app.goo.gl/yourputtputtlink"}]
       },
       {
+        "id": "shelley-kayak",
+        "name": "Shelley Point Kayak Tours",
+        "description": "Explore the coastline from a new perspective with a guided kayak tour with a local expert. Perfect for families and adventure seekers alike. Equipment and guides are provided.",
+        "image": "/images/kayaking.webp",
+        "time": "15 min walk or 5 min drive",
+        "categories": ["outdoors", "family", "wildlife", "active"],
+        "mapsQuery": "Shelley Point Kayaking, St Helena Bay",
+        "additionalLinks": [{"title": "Contact Billy", "url": "tel:+27828055363"}]
+      },
+      {
+        "id": "shelley-snorkeling",
+        "name": "Shelley Point Snorkeling",
+        "description": "Discover the underwater world. There are multiple snorkeling spots available in and around Shelley Point Estate. Unfortunately, own equipment is required for snorkeling. Please bring your own gear and enjoy the vibrant marine life in the bay. Check weather conditions prior to snorkeling.",
+        "image": "/images/snorkeling.webp",
+        "time": "15 min walk or 5 min drive",
+        "categories": ["outdoors", "family", "wildlife", "active"],
+        "additionalLinks": [{"title": "Henri's Pool (snorkeling spot)", "url": "https://maps.app.goo.gl/hBsAsLncFFnDm2hm7"}]
+      },
+      {
+        "id": "diving-st-helena-bay",
+        "name": "St. Helena Bay Diving",
+        "description": "Experience the underwater world of St. Helena Bay with guided diving tours. Perfect for families and marine enthusiasts alike. Equipment and guides are provided. They also offer certification courses for beginners or novice divers.",
+        "image": "/images/diving.webp",
+        "time": "15 min drive",
+        "categories": ["outdoors", "wildlife", "active"],
+        "mapsQuery": "Coast To Coast Diving Center, St Helena Bay",
+        "additionalLinks": [{"title": "Coast To Coast Diving Center", "url": "https://coasttocoastdive.ctcdiving.workers.dev/"}]
+      },
+      {
         "id": "the-local-market",
         "name": "Flagship Weekend market",
         "description": "Weekends, the market (informal) is open on most weekends just outside the estate. A great spot to pick up great coffee and pancakes, local crafts.",
