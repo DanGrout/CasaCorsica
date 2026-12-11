@@ -156,6 +156,7 @@ type WeatherDay = {
   minTemperature: number
   maxWindSpeed: number
   rainProbability: number | null
+  precipitationSum: number | null
 }
 
 const ST_HELEN_BAY = { latitude: -32.42, longitude: 17.58 }
@@ -186,7 +187,7 @@ function WeatherSection() {
         const params = new URLSearchParams({
           latitude: String(ST_HELEN_BAY.latitude),
           longitude: String(ST_HELEN_BAY.longitude),
-          daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max',
+          daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max',
           timezone: 'Africa/Johannesburg',
           forecast_days: '3',
         })
@@ -208,6 +209,7 @@ function WeatherSection() {
             minTemperature: daily.temperature_2m_min[index],
             maxWindSpeed: daily.wind_speed_10m_max[index],
             rainProbability: daily.precipitation_probability_max?.[index] ?? null,
+            precipitationSum: daily.precipitation_sum?.[index] ?? null,
           })),
         )
       } catch (error) {
@@ -247,7 +249,10 @@ function WeatherSection() {
                     {day.rainProbability !== null && (
                       <span className="flex items-center justify-center gap-1">
                         <Droplets className="size-3.5" aria-hidden />
-                        {Math.round(day.rainProbability)}% rain
+                        {Math.round(day.rainProbability)}%
+                        {day.precipitationSum !== null && (
+                          <> · {day.precipitationSum.toFixed(1)} mm</>
+                        )}
                       </span>
                     )}
                   </div>
