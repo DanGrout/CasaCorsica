@@ -78,15 +78,6 @@
         "additionalLinks": [{"title": "Surfing Spot", "url": "https://maps.app.goo.gl/pcHj3CgEMLoy4xYdA"}, {"title":"Surfing Conditions", "url": "https://surf-reports.com/South-Africa/Western-Cape/West-Coast-District-Municipality/Stompneus/"}, {"title": "Parking Area", "url": "https://maps.app.goo.gl/iD9u6zgqnAGXNhBi6"}, {"title": "History and Map", "url": "https://www.mondo.surf/surf-spot/heaven/guide/12275"}]
       },
       {
-        "id": "shelley-point-pool",
-        "name": "Private Pool at Shelley Point",
-        "description": "Take a refreshing dip in the private pool located just behind the house. The pool is perfect for families and offers a tranquil escape from the wind and the heat. Please keep children supervised at all times. Please note that the pool requires an access tag, the tag is located on the guest set of keys.",
-        "image": "/images/swimming-pool.webp",
-        "time": "15 min walk or 5 min drive",
-        "categories": ["outdoors", "family"],
-        "additionalLinks": [{"title": "Pool Access", "url": "https://maps.app.goo.gl/yourpoolaccesslink"}]
-      },
-      {
         "id": "shelley-putt-putt",
         "name": "Shelley Point Putt-Putt",
         "description": "Enjoy a round of Putt Putt at the Shelley Point Putt-Putt course. Perfect for families and golf enthusiasts alike. Clubs can be rented at the clubhouse.",
