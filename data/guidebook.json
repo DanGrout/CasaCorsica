@@ -3,7 +3,7 @@
     "name": "Casa Corsica",
     "tagline": "Your home away from home on the Weskus",
     "location": "Shelley Point, St Helena Bay",
-    "address": "Casa Corsica, Shelley Point, St Helena Bay, South Africa",
+    "address": "17 21st Street, Shelley Point Estate, St Helena Bay, South Africa",
     "heroImage": "/images/wine-fire.webp"
   },
   "welcome": {
@@ -642,6 +642,99 @@
         "location": "Above the TV",
         "image": "/images/art-crown.webp",
         "available": true
+      }
+    ]
+  },
+  "fauna": {
+    "categories": ["birds", "land", "sea"],
+    "animals": [
+      {
+        "id": "southern-right-whale",
+        "name": "Southern Right Whale",
+        "description": "Best seen between June and November as these gentle giants visit the bay. Look from the beach or lighthouse during calm, high-tide conditions.",
+        "image": "/images/southern-right-whale.webp",
+        "category": "sea",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Southern_right_whale"
+      },
+      {
+        "id": "cape-fur-seal",
+        "name": "Cape Fur Seal",
+        "description": "These lively seals may be spotted along the coast and around reefs, especially near fishing boats and rocky shoreline areas.",
+        "image": "/images/cape-fur-seal.webp",
+        "category": "sea",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Arctocephalus_pusillus"
+      },
+      {
+        "id": "bottlenose-dolphin",
+        "name": "Bottlenose Dolphin",
+        "description": "Commonly seen travelling in groups across the bay. Watch for fins and splashing near the point or from the western beach.",
+        "image": "/images/bottlenose-dolphin.webp",
+        "category": "sea",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin"
+      },
+      {
+        "id": "african-penguin",
+        "name": "African Penguin",
+        "description": "An endangered coastal seabird that is occasionally seen along the West Coast. Keep a respectful distance and never feed or touch wildlife.",
+        "image": "/images/african-penguin.webp",
+        "category": "birds",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/African_penguin"
+      },
+      {
+        "id": "helmeted-guineafowl",
+        "name": "Helmeted Guineafowl",
+        "description": "A distinctive ground-dwelling bird with a prominent casque on its head. They are often seen foraging in open woodlands and grasslands.",
+        "image": "/images/helmeted-guineafowl.webp",
+        "category": "birds",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Helmeted_guinea_fowl"
+      },
+      {
+        "id": "rock-kestrel",
+        "name": "Rock Kestrel",
+        "description": "A medium-sized bird of prey found in rocky areas. They are known for their agility and ability to catch insects and small mammals.",
+        "image": "/images/rock-kestrel.webp",
+        "category": "birds",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_kestrel"
+      },
+      {
+        "id": "cape-gannet",
+        "name": "Cape Gannet",
+        "description": "Look for this striking white seabird diving dramatically into the ocean in pursuit of fish.",
+        "image": "/images/cape-gannet.webp",
+        "category": "birds",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_gannet"
+      },
+      {
+        "id": "african-black-oystercatcher",
+        "name": "African Black Oystercatcher",
+        "description": "A distinctive black shorebird with red legs and a bright red bill, often found feeding on mussels along rocky beaches.",
+        "image": "/images/african-black-oystercatcher.webp",
+        "category": "birds",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/African_oystercatcher"
+      },
+      {
+        "id": "greater-flamingo",
+        "name": "Greater Flamingo",
+        "description": "Tall pink waterbirds may be seen feeding in shallow lagoons and estuaries around the wider West Coast.",
+        "image": "/images/greater-flamingo.webp",
+        "category": "birds",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Greater_flamingo"
+      },
+      {
+        "id": "chacma-baboon",
+        "name": "Chacma Baboon",
+        "description": "Large baboons may be encountered around surrounding natural areas. Do not approach or feed them, and keep vehicles and food secure.",
+        "image": "/images/chacma-baboon.webp",
+        "category": "land",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Chacma_baboon"
+      },
+      {
+        "id": "cape-tortoise",
+        "name": "Angulate Tortoise",
+        "description": "A small, slow-moving tortoise native to the Western Cape. Look carefully along the dunes and roadside verge, and never handle wildlife unnecessarily.",
+        "image": "/images/cape-tortoise.webp",
+        "category": "land",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Angulate_tortoise"
       }
     ]
   }

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ArrowLeft, Compass, House, Palette, Phone, Search, SlidersHorizontal, Sun, Utensils, type LucideIcon } from 'lucide-react'
+import { ArrowLeft, Compass, House, Palette, PawPrint, Phone, Search, SlidersHorizontal, Sun, Utensils, type LucideIcon } from 'lucide-react'
 import { type Section, useSection } from '@/hooks/use-section'
 import { guidebook } from '@/lib/guidebook'
 import { cn } from '@/lib/utils'
@@ -14,13 +14,15 @@ import { HouseSection } from '@/components/guide/sections/house-section'
 import { ContactsSection } from '@/components/guide/sections/contacts-section'
 import { SuggestSection } from '@/components/guide/sections/suggest-section'
 import { ArtSection } from '@/components/guide/sections/art-section'
+import { FaunaSection } from '@/components/guide/sections/fauna-section'
 
 const tabs: { section: Section; label: string; icon: LucideIcon }[] = [
   { section: 'home', label: 'Welcome', icon: Sun },
   { section: 'explore', label: 'Explore', icon: Compass },
   { section: 'eat', label: 'Eat', icon: Utensils },
-  { section: 'house', label: 'FAQ', icon: House },
   { section: 'art', label: 'Art', icon: Palette },
+  { section: 'fauna', label: 'Fauna', icon: PawPrint },
+  { section: 'house', label: 'FAQ', icon: House },
   { section: 'contacts', label: 'SOS', icon: Phone },
 ]
 
@@ -58,16 +60,17 @@ export function GuideApp() {
         {section === 'explore' && <ExploreSection />}
         {section === 'eat' && <EatSection />}
         {section === 'house' && <HouseSection />}
-        {section === 'contacts' && <ContactsSection />}
+        {section === 'fauna' && <FaunaSection />}
         {section === 'suggest' && <SuggestSection />}
         {section === 'art' && <ArtSection />}
+        {section === 'contacts' && <ContactsSection />}
       </main>
 
       <nav
         aria-label="Guide sections"
         className="fixed inset-x-0 bottom-0 z-40 border-t bg-background/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-md"
       >
-        <ul className="mx-auto grid max-w-xl grid-cols-6">
+        <ul className="mx-auto grid max-w-xl grid-cols-7">
           {tabs.map(({ section: target, label, icon: Icon }) => {
             const active = section === target
             return (

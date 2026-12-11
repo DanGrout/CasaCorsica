@@ -18,7 +18,7 @@ import {
   LogOut,
   MessageSquareHeart,
   Palette,
-  Phone,
+  PawPrint,
   Snowflake,
   Sun,
   Utensils,
@@ -33,9 +33,9 @@ import type { Section } from '@/hooks/use-section'
 const tiles: { section: Section; label: string; description: string; icon: LucideIcon }[] = [
   { section: 'explore', label: 'Things to Do', description: 'Beaches, whales & day trips', icon: Compass },
   { section: 'eat', label: 'Eat & Drink', description: 'Seafood, coffee & sundowners', icon: Utensils },
-  { section: 'house', label: 'House Guide', description: 'Appliances, rules & FAQs', icon: House },
-  { section: 'contacts', label: 'Emergency', description: 'Tap-to-call contacts', icon: Phone },
   { section: 'art', label: 'The Art', description: `Works by ${guidebook.art.artist}`, icon: Palette },
+  { section: 'fauna', label: 'Local Fauna', description: 'Wildlife you might see', icon: PawPrint },
+  { section: 'house', label: 'House Guide', description: 'Appliances, rules & FAQs', icon: House },
   { section: 'suggest', label: 'Suggestions', description: 'Leave us a note', icon: MessageSquareHeart },
 ]
 
@@ -241,14 +241,14 @@ function WeatherSection() {
                   <p className="mt-2 font-serif text-xl font-medium">
                     {Math.round(day.maxTemperature)}°C <span className="text-sm text-muted-foreground">/ {Math.round(day.minTemperature)}°C</span>
                   </p>
-                  <div className="mt-auto flex flex-col gap-1 pt-2 text-[0.68rem] leading-tight text-muted-foreground">
+                  <div className="mt-auto flex flex-col gap-1 pt-2 text-[0.6rem] leading-tight text-muted-foreground">
                     <span className="flex items-center justify-center gap-1">
                       <Wind className="size-3.5" aria-hidden />
                       {Math.round(day.maxWindSpeed)} km/h
                     </span>
                     {day.rainProbability !== null && (
                       <span className="flex items-center justify-center gap-1">
-                        <Droplets className="size-3.5" aria-hidden />
+                        <Droplets className="size-2.5" aria-hidden />
                         {Math.round(day.rainProbability)}%
                         {day.precipitationSum !== null && (
                           <> · {day.precipitationSum.toFixed(1)} mm</>

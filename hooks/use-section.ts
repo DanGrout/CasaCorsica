@@ -1,8 +1,8 @@
 'use client'
 
-import { useCallback, useSyncExternalStore } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 
-export const sections = ['home', 'explore', 'eat', 'house', 'contacts', 'suggest', 'art'] as const
+export const sections = ['home', 'explore', 'eat', 'house', 'contacts', 'suggest', 'art', 'fauna'] as const
 export type Section = (typeof sections)[number]
 
 function readSection(): Section {
@@ -16,13 +16,21 @@ function subscribe(callback: () => void) {
 }
 
 export function useSection() {
-  const section = useSyncExternalStore(subscribe, readSection, () => 'home' as Section)
+  const [section, setSection] = useState<Section>('home')
+
+  useEffect(() => {
+    setSection(readSection())
+    const handleHashChange = () => setSection(readSection())
+    const unsubscribe = subscribe(handleHashChange)
+    return () => unsubscribe()
+  }, [])
 
   const navigate = useCallback((next: Section) => {
     if (next === readSection()) {
       window.scrollTo({ top: 0 })
       return
     }
+    setSection(next)
     window.location.hash = next === 'home' ? '' : next
     if (next === 'home') history.replaceState(null, '', window.location.pathname)
     window.dispatchEvent(new HashChangeEvent('hashchange'))

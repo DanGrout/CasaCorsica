@@ -62,6 +62,15 @@ export type VenueGroup = { type: string; items: Venue[] }
 
 export type GuideEntry = { id: string; title: string; body: string }
 
+export type Animal = {
+  id: string
+  name: string
+  description: string
+  image: string
+  category: 'birds' | 'land' | 'sea'
+  wikipediaUrl: string
+}
+
 export type ArtPiece = {
   id: string
   title: string
@@ -110,6 +119,10 @@ export type Guidebook = {
   }
   suggestions: { formspreeEndpoint: string; intro: string }
   art: { artist: string; intro: string; pieces: ArtPiece[] }
+  fauna: {
+    categories: string[]
+    animals: Animal[]
+  }
 }
 
 export const guidebook = normalizeAssetPaths(data as Guidebook) as Guidebook

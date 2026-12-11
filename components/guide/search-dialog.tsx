@@ -6,10 +6,11 @@ import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
 import { FilterChips } from '@/components/guide/filter-chips'
 import { ActivityCard, VenueCard } from '@/components/guide/listing-cards'
-import { type Activity, type Venue, distanceTabs, guidebook } from '@/lib/guidebook'
+import { type Activity, type Animal, type Venue, distanceTabs, guidebook } from '@/lib/guidebook'
 
 type IndexedActivity = Activity & { distance: string }
 type IndexedVenue = Venue & { type: string }
+type IndexedAnimal = Animal & { type: string }
 
 const activities: IndexedActivity[] = distanceTabs.flatMap((tab) =>
   guidebook.thingsToDo[tab.key].map((item) => ({ ...item, distance: tab.label })),
@@ -17,7 +18,8 @@ const activities: IndexedActivity[] = distanceTabs.flatMap((tab) =>
 const venues: IndexedVenue[] = guidebook.eatDrink.groups.flatMap((group) =>
   group.items.map((item) => ({ ...item, type: group.type })),
 )
-const filterOptions = [...guidebook.thingsToDo.categories, ...guidebook.eatDrink.groups.map((g) => g.type)]
+const fauna: IndexedAnimal[] = guidebook.fauna.animals.map((item) => ({ ...item, type: 'wildlife' }))
+const filterOptions = [...guidebook.thingsToDo.categories, ...guidebook.eatDrink.groups.map((g) => g.type), ...guidebook.fauna.categories]
 
 function matches(text: string[], query: string) {
   return text.join(' ').toLowerCase().includes(query)
@@ -38,12 +40,17 @@ export function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChan
       (v) =>
         (filter === 'all' || v.type === filter) && (!q || matches([v.name, v.description, v.area, v.type], q)),
     )
+    const faunaResults = fauna.filter(
+      (animal) =>
+        (filter === 'all' || animal.category === filter) &&
+        (!q || matches([animal.name, animal.description, animal.category], q)),
+    )
     const guideResults =
       filter === 'all' && q ? guidebook.houseGuide.filter((g) => matches([g.title, g.body], q)) : []
-    return { activityResults, venueResults, guideResults }
+    return { activityResults, venueResults, faunaResults, guideResults }
   }, [q, filter])
 
-  const total = results.activityResults.length + results.venueResults.length + results.guideResults.length
+  const total = results.activityResults.length + results.venueResults.length + results.faunaResults.length + results.guideResults.length
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -94,6 +101,22 @@ export function SearchDialog({ open, onOpenChange }: { open: boolean; onOpenChan
               <ResultGroup title="Eat & drink">
                 {results.venueResults.map((v) => (
                   <VenueCard key={v.id} venue={v} />
+                ))}
+              </ResultGroup>
+            )}
+            {results.faunaResults.length > 0 && (
+              <ResultGroup title="Local fauna">
+                {results.faunaResults.map((animal) => (
+                  <div key={animal.id} className="rounded-2xl border bg-card p-4">
+                    <div className="flex items-start justify-between gap-3">
+                      <h3 className="font-serif text-lg font-medium">{animal.name}</h3>
+                      <span className="shrink-0 rounded-full bg-secondary px-2.5 py-1 text-xs font-medium capitalize text-secondary-foreground">{animal.category}</span>
+                    </div>
+                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{animal.description}</p>
+                    <a href={animal.wikipediaUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex h-11 items-center rounded-xl border px-4 text-sm font-medium">
+                      Read more
+                    </a>
+                  </div>
                 ))}
               </ResultGroup>
             )}
