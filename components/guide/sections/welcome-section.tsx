@@ -158,7 +158,7 @@ type WeatherDay = {
   rainProbability: number | null
 }
 
-const ST_HELEN_BAY = { latitude: -32.77, longitude: 18.03 }
+const ST_HELEN_BAY = { latitude: -32.42, longitude: 17.58 }
 
 function getWeatherCondition(code: number): { icon: LucideIcon; label: string } {
   if (code === 0) return { icon: Sun, label: 'Clear' }
